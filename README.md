@@ -12,6 +12,7 @@ Think about these four components and the messages they send between each other.
 Before you write any code, use the coding agent in planning mode and focus on documentation first. Draft the docs that explain the feature, workflow, and configuration as part of the plan, then implement only after the docs are clear.
 
 ### My Smart City Project: [Project Name]
+My project concerns absolutely everyone, including you, and i think you should all pay very close attention. This project models pedestrian walking patterns within a city so that my tech cooperation may sell redundant ai solutions to nonexistant problems for massive profit, ultimately leading to increased taxpayer spending while funneling public spending in to billionare pockets.
 
 #### 1. The Trigger (Who/What is moving?)
 Describe the **Agents** (Humans, Animals, Vehicles) and the **Surroundings** (Weather, Time).
